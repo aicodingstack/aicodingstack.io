@@ -3637,9 +3637,9 @@ export const faqMetadata: Record<string, FaqItem[]> = {
 export const stackCounts: Record<string, number> = {
   ides: 9,
   clis: 30,
-  desktops: 13,
+  desktops: 14,
   extensions: 19,
   models: 145,
   'model-providers': 17,
-  vendors: 48,
+  vendors: 49,
 }
