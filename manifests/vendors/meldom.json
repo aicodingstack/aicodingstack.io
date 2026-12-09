@@ -1,0 +1,67 @@
+{
+  "$schema": "../$schemas/vendor.schema.json",
+  "id": "meldom",
+  "name": "Meldom",
+  "description": "Meldom builds a desktop command center that runs AI coding agents as one coordinated team.",
+  "translations": {
+    "zh-Hans": {
+      "description": "Meldom 打造桌面指挥中心，让 AI 编码代理作为一个协作团队运行。"
+    },
+    "de": {
+      "description": "Meldom entwickelt eine Desktop-Kommandozentrale, die KI-Coding-Agenten als koordiniertes Team arbeiten lässt."
+    },
+    "ko": {
+      "description": "Meldom은 AI 코딩 에이전트를 하나의 협업 팀으로 운영하는 데스크톱 커맨드 센터를 만듭니다."
+    },
+    "es": {
+      "description": "Meldom crea un centro de mando de escritorio que ejecuta agentes de programación con IA como un equipo coordinado."
+    },
+    "fr": {
+      "description": "Meldom conçoit un centre de commande de bureau qui fait travailler les agents de codage IA comme une équipe coordonnée."
+    },
+    "id": {
+      "description": "Meldom membangun pusat kendali desktop yang menjalankan agen coding AI sebagai satu tim yang terkoordinasi."
+    },
+    "ja": {
+      "description": "Meldom は、AI コーディングエージェントを一つのチームとして動かすデスクトップのコマンドセンターを開発しています。"
+    },
+    "pt": {
+      "description": "A Meldom cria uma central de comando para desktop que faz os agentes de programação com IA trabalharem como uma equipe coordenada."
+    },
+    "ru": {
+      "description": "Meldom создаёт настольный командный центр, в котором ИИ-агенты программирования работают как единая команда."
+    },
+    "tr": {
+      "description": "Meldom, yapay zeka kodlama ajanlarını tek bir koordineli ekip olarak çalıştıran bir masaüstü komuta merkezi geliştirir."
+    },
+    "zh-Hant": {
+      "description": "Meldom 打造桌面指揮中心，讓 AI 程式設計代理作為一個協作團隊運作。"
+    }
+  },
+  "verified": true,
+  "sources": [
+    {
+      "url": "https://meldom.com/",
+      "title": "Meldom official site",
+      "fields": ["name", "description", "websiteUrl"]
+    },
+    {
+      "url": "https://x.com/meldomapp",
+      "title": "Meldom on X",
+      "fields": ["communityUrls.twitter"]
+    }
+  ],
+  "lastVerifiedAt": "2026-12-09",
+  "verifiedBy": "vildanbina",
+  "confidence": "high",
+  "websiteUrl": "https://meldom.com",
+  "communityUrls": {
+    "linkedin": null,
+    "twitter": "https://x.com/meldomapp",
+    "github": "https://github.com/meldomapp",
+    "youtube": null,
+    "discord": null,
+    "reddit": null,
+    "blog": null
+  }
+}
