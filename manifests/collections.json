@@ -1651,6 +1651,63 @@
             "url": "https://github.com/obra/superpowers",
             "description": "Agentic skills framework and software development methodology spanning planning, TDD, debugging, code review, and execution",
             "lastVerifiedAt": "2026-07-31"
+          },
+          {
+            "translations": {
+              "en": {
+                "name": "TestMu Embody",
+                "description": "Hosted MCP server where coding agents lease real phones, Macs with Xcode and Linux desktops to verify their changes"
+              },
+              "de": {
+                "name": "TestMu Embody",
+                "description": "Gehosteter MCP-Server, über den Coding-Agents echte Smartphones, Macs mit Xcode und Linux-Desktops mieten, um ihre Änderungen zu prüfen"
+              },
+              "es": {
+                "name": "TestMu Embody",
+                "description": "Servidor MCP alojado donde los agentes de codificación alquilan teléfonos reales, Macs con Xcode y escritorios Linux para verificar sus cambios"
+              },
+              "fr": {
+                "name": "TestMu Embody",
+                "description": "Serveur MCP hébergé où les agents de codage louent de vrais téléphones, des Mac avec Xcode et des bureaux Linux pour vérifier leurs modifications"
+              },
+              "id": {
+                "name": "TestMu Embody",
+                "description": "Server MCP terkelola tempat agen coding menyewa ponsel asli, Mac dengan Xcode, dan desktop Linux untuk memverifikasi perubahannya"
+              },
+              "ja": {
+                "name": "TestMu Embody",
+                "description": "コーディングエージェントが実機スマートフォン、Xcode 入りの Mac、Linux デスクトップを借りて変更を検証できるホスト型 MCP サーバー"
+              },
+              "ko": {
+                "name": "TestMu Embody",
+                "description": "코딩 에이전트가 실제 휴대폰, Xcode가 설치된 Mac, Linux 데스크톱을 임대해 변경 사항을 검증하는 호스팅 MCP 서버"
+              },
+              "pt": {
+                "name": "TestMu Embody",
+                "description": "Servidor MCP hospedado onde agentes de codificação alugam celulares reais, Macs com Xcode e desktops Linux para verificar suas mudanças"
+              },
+              "ru": {
+                "name": "TestMu Embody",
+                "description": "Облачный MCP-сервер, через который агенты для программирования арендуют реальные телефоны, Mac с Xcode и Linux-десктопы для проверки своих изменений"
+              },
+              "tr": {
+                "name": "TestMu Embody",
+                "description": "Kodlama ajanlarının değişikliklerini doğrulamak için gerçek telefonlar, Xcode yüklü Mac'ler ve Linux masaüstleri kiraladığı barındırılan MCP sunucusu"
+              },
+              "zh-Hans": {
+                "name": "TestMu Embody",
+                "description": "托管 MCP 服务器，编码智能体可租用真实手机、带 Xcode 的 Mac 和 Linux 桌面来验证自己的改动"
+              },
+              "zh-Hant": {
+                "name": "TestMu Embody",
+                "description": "託管 MCP 伺服器，程式設計智慧體可租用真實手機、配備 Xcode 的 Mac 和 Linux 桌面來驗證自己的變更"
+              }
+            },
+            "id": "testmu-embody",
+            "name": "TestMu Embody",
+            "url": "https://www.testmuai.com/embody/",
+            "description": "Hosted MCP server where coding agents lease real phones, Macs with Xcode and Linux desktops to verify their changes",
+            "lastVerifiedAt": "2026-12-16"
           }
         ]
       },
