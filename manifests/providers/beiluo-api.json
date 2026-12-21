@@ -1,0 +1,68 @@
+{
+  "$schema": "../$schemas/provider.schema.json",
+  "id": "beiluo-api",
+  "name": "北洛API",
+  "description": "A paid third-party API gateway providing access to multiple AI models through one API key.",
+  "translations": {
+    "de": {
+      "description": "Kostenpflichtiges API-Gateway eines Drittanbieters für den Zugriff auf mehrere KI-Modelle mit einem API-Schlüssel."
+    },
+    "es": {
+      "description": "Pasarela de API de terceros de pago para acceder a varios modelos de IA con una sola clave de API."
+    },
+    "fr": {
+      "description": "Passerelle API tierce payante donnant accès à plusieurs modèles d’IA avec une seule clé API."
+    },
+    "id": {
+      "description": "Gateway API pihak ketiga berbayar untuk mengakses beberapa model AI dengan satu kunci API."
+    },
+    "ja": {
+      "description": "1つのAPIキーで複数のAIモデルにアクセスできる、有料のサードパーティAPIゲートウェイ。"
+    },
+    "ko": {
+      "description": "하나의 API 키로 여러 AI 모델에 접근할 수 있는 유료 타사 API 게이트웨이입니다."
+    },
+    "pt": {
+      "description": "Gateway de API pago de terceiros para acessar vários modelos de IA com uma única chave de API."
+    },
+    "ru": {
+      "description": "Платный сторонний API-шлюз для доступа к нескольким моделям ИИ с помощью одного API-ключа."
+    },
+    "tr": {
+      "description": "Tek bir API anahtarıyla birden fazla yapay zekâ modeline erişim sağlayan ücretli üçüncü taraf API ağ geçidi."
+    },
+    "zh-Hans": {
+      "description": "付费第三方 API 网关，可通过一个 API 密钥访问多种 AI 模型。"
+    },
+    "zh-Hant": {
+      "description": "付費第三方 API 閘道，可透過一個 API 金鑰存取多種 AI 模型。"
+    }
+  },
+  "verified": false,
+  "websiteUrl": "https://beiluoxi.xyz/",
+  "docsUrl": null,
+  "vendor": "beiluo-api",
+  "type": "model-service-provider",
+  "applyKeyUrl": null,
+  "platformUrls": {
+    "huggingface": null,
+    "artificialAnalysis": null,
+    "openrouter": null
+  },
+  "communityUrls": {
+    "linkedin": null,
+    "twitter": null,
+    "github": null,
+    "youtube": null,
+    "discord": null,
+    "reddit": null,
+    "blog": null
+  },
+  "sources": [
+    {
+      "url": "https://beiluoxi.xyz/home",
+      "title": "北洛API official homepage",
+      "fields": ["name", "description", "websiteUrl", "type"]
+    }
+  ]
+}
