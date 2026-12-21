@@ -40,7 +40,7 @@
   },
   "verified": false,
   "websiteUrl": "https://vooqi.xyz/",
-  "docsUrl": "https://vooqi.xyz/custom/16015af65d6f3ccd",
+  "docsUrl": "https://vooqi.xyz/docs/",
   "vendor": "vooqi-api",
   "type": "model-service-provider",
   "applyKeyUrl": null,
@@ -62,19 +62,17 @@
     {
       "url": "https://vooqi.xyz/",
       "title": "伍六七API official homepage",
-      "fields": [
-        "name",
-        "description",
-        "websiteUrl",
-        "type"
-      ]
+      "fields": ["name", "description", "websiteUrl", "type"]
     },
     {
       "url": "https://vooqi.xyz/model-plaza?embedded=1",
       "title": "伍六七API public model and pricing catalog",
-      "fields": [
-        "description"
-      ]
+      "fields": ["description"]
+    },
+    {
+      "url": "https://vooqi.xyz/docs/",
+      "title": "伍六七API public API documentation",
+      "fields": ["docsUrl"]
     }
   ],
   "lastVerifiedAt": "2026-12-21",
