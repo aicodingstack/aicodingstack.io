@@ -6,8 +6,8 @@ Snapshot date: 2026-09-24. Regenerate with `pnpm data-health:report`.
 
 | Metric | Value |
 | --- | ---: |
-| Manifest records | 281 |
-| Records with structured sources | 281 |
+| Manifest records | 283 |
+| Records with structured sources | 283 |
 | Verified records | 281 |
 | Verified with complete provenance | 281 |
 | Stale verified records | 148 |
@@ -28,8 +28,8 @@ Snapshot date: 2026-09-24. Regenerate with `pnpm data-health:report`.
 | desktops | 13 | 13 | 13 | 0 |
 | extensions | 19 | 19 | 19 | 2 |
 | models | 145 | 145 | 145 | 129 |
-| providers | 17 | 17 | 17 | 17 |
-| vendors | 48 | 48 | 48 | 0 |
+| providers | 18 | 17 | 17 | 17 |
+| vendors | 49 | 48 | 48 | 0 |
 
 ## Translation Placeholder Proxy
 

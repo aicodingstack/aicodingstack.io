@@ -10,8 +10,8 @@
     "vendors": 90
   },
   "summary": {
-    "totalRecords": 281,
-    "recordsWithSources": 281,
+    "totalRecords": 283,
+    "recordsWithSources": 283,
     "verifiedRecords": 281,
     "provenanceComplete": 281,
     "staleVerifiedRecords": 148,
@@ -59,13 +59,13 @@
       "stale": 129
     },
     "providers": {
-      "total": 17,
+      "total": 18,
       "verified": 17,
       "provenanceComplete": 17,
       "stale": 17
     },
     "vendors": {
-      "total": 48,
+      "total": 49,
       "verified": 48,
       "provenanceComplete": 48,
       "stale": 0

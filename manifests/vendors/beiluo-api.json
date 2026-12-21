@@ -1,0 +1,59 @@
+{
+  "$schema": "../$schemas/vendor.schema.json",
+  "id": "beiluo-api",
+  "name": "北洛API",
+  "description": "Team operating 北洛API, a paid third-party API gateway for multiple AI models.",
+  "translations": {
+    "de": {
+      "description": "Team hinter 北洛API, einem kostenpflichtigen API-Gateway eines Drittanbieters für mehrere KI-Modelle."
+    },
+    "es": {
+      "description": "Equipo que opera 北洛API, una pasarela de API de terceros de pago para varios modelos de IA."
+    },
+    "fr": {
+      "description": "Équipe exploitant 北洛API, une passerelle API tierce payante pour plusieurs modèles d’IA."
+    },
+    "id": {
+      "description": "Tim yang mengoperasikan 北洛API, gateway API pihak ketiga berbayar untuk beberapa model AI."
+    },
+    "ja": {
+      "description": "複数のAIモデルに対応した有料のサードパーティAPIゲートウェイ、北洛APIの運営チーム。"
+    },
+    "ko": {
+      "description": "여러 AI 모델을 지원하는 유료 타사 API 게이트웨이 北洛API를 운영하는 팀입니다."
+    },
+    "pt": {
+      "description": "Equipe que opera 北洛API, um gateway de API pago de terceiros para vários modelos de IA."
+    },
+    "ru": {
+      "description": "Команда, управляющая 北洛API — платным сторонним API-шлюзом для нескольких моделей ИИ."
+    },
+    "tr": {
+      "description": "Birden fazla yapay zekâ modeli için ücretli üçüncü taraf API ağ geçidi 北洛API’yi işleten ekip."
+    },
+    "zh-Hans": {
+      "description": "运营北洛API的团队，提供付费第三方多模型 API 网关。"
+    },
+    "zh-Hant": {
+      "description": "營運北洛API的團隊，提供付費第三方多模型 API 閘道。"
+    }
+  },
+  "verified": false,
+  "websiteUrl": "https://beiluoxi.xyz/",
+  "communityUrls": {
+    "linkedin": null,
+    "twitter": null,
+    "github": null,
+    "youtube": null,
+    "discord": null,
+    "reddit": null,
+    "blog": null
+  },
+  "sources": [
+    {
+      "url": "https://beiluoxi.xyz/home",
+      "title": "北洛API official homepage",
+      "fields": ["name", "websiteUrl"]
+    }
+  ]
+}
