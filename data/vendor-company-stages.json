@@ -299,6 +299,11 @@
       "source": null
     },
     {
+      "vendorId": "meldom",
+      "stage": "startup",
+      "source": null
+    },
+    {
       "vendorId": "novita-ai",
       "stage": "startup",
       "source": null

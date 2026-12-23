@@ -1,0 +1,107 @@
+{
+  "$schema": "../$schemas/desktop.schema.json",
+  "translations": {
+    "de": {
+      "description": "Meldom ist die Kommandozentrale für KI-Coding-Agenten: Mehrere Agenten arbeiten parallel in isolierten Arbeitsbereichen, und jede Änderung wird vor dem Ausliefern geprüft."
+    },
+    "es": {
+      "description": "Meldom es el centro de mando para agentes de programación con IA: ejecuta varios agentes en paralelo, cada uno aislado, y revisas cada cambio antes de publicarlo."
+    },
+    "fr": {
+      "description": "Meldom est le centre de commande des agents de codage IA : plusieurs agents travaillent en parallèle, chacun isolé, et chaque changement est relu avant livraison."
+    },
+    "id": {
+      "description": "Meldom adalah pusat kendali agen coding AI: beberapa agen bekerja paralel di ruang kerja terisolasi, dan setiap perubahan ditinjau sebelum dirilis."
+    },
+    "ja": {
+      "description": "Meldom は AI コーディングエージェントのコマンドセンターです。複数のエージェントが独立したワークスペースで並行作業し、すべての変更を出荷前にレビューできます。"
+    },
+    "ko": {
+      "description": "Meldom은 AI 코딩 에이전트를 위한 커맨드 센터입니다. 여러 에이전트가 격리된 작업 공간에서 병렬로 일하고, 모든 변경 사항을 배포 전에 검토합니다."
+    },
+    "pt": {
+      "description": "O Meldom é a central de comando para agentes de programação com IA: vários agentes trabalham em paralelo, isolados, e cada mudança é revisada antes de publicar."
+    },
+    "ru": {
+      "description": "Meldom — командный центр для ИИ-агентов программирования: агенты работают параллельно в изолированных пространствах, а каждое изменение проверяется перед выпуском."
+    },
+    "tr": {
+      "description": "Meldom, yapay zeka kodlama ajanları için komuta merkezidir: ajanlar yalıtılmış alanlarda paralel çalışır ve her değişiklik yayından önce incelenir."
+    },
+    "zh-Hans": {
+      "description": "Meldom 是 AI 编码代理的指挥中心：多个代理在各自隔离的工作区并行工作，每项变更在发布前都经过审查。"
+    },
+    "zh-Hant": {
+      "description": "Meldom 是 AI 程式設計代理的指揮中心：多個代理在各自隔離的工作區平行工作，每項變更在發布前都經過審查。"
+    }
+  },
+  "verified": true,
+  "sources": [
+    {
+      "url": "https://meldom.com/",
+      "title": "Meldom official site",
+      "fields": ["name", "description", "websiteUrl", "pricing", "platforms"]
+    },
+    {
+      "url": "https://meldom.com/docs",
+      "title": "Meldom documentation",
+      "fields": ["docsUrl"]
+    },
+    {
+      "url": "https://meldom.com/changelog",
+      "title": "Meldom changelog",
+      "fields": ["latestVersion", "resourceUrls.changelog"]
+    }
+  ],
+  "lastVerifiedAt": "2026-12-09",
+  "verifiedBy": "vildanbina",
+  "confidence": "high",
+  "id": "meldom",
+  "name": "Meldom",
+  "description": "Meldom is the command center for AI coding agents: it runs several agents in parallel, each in its own isolated workspace, with every change reviewed before it ships.",
+  "websiteUrl": "https://meldom.com",
+  "docsUrl": "https://meldom.com/docs",
+  "vendor": "Meldom",
+  "latestVersion": "0.0.38",
+  "githubUrl": null,
+  "license": "Proprietary",
+  "pricing": [
+    {
+      "name": "One-time purchase ($99 launch price)",
+      "value": null,
+      "currency": "USD",
+      "per": "custom",
+      "category": "Individual"
+    }
+  ],
+  "resourceUrls": {
+    "download": "https://meldom.com/#pricing",
+    "changelog": "https://meldom.com/changelog",
+    "pricing": "https://meldom.com/#pricing",
+    "issue": null
+  },
+  "communityUrls": {
+    "linkedin": null,
+    "twitter": "https://x.com/meldomapp",
+    "github": null,
+    "youtube": null,
+    "discord": null,
+    "reddit": null,
+    "blog": null
+  },
+  "relatedProducts": [],
+  "platforms": [
+    {
+      "os": "macOS",
+      "installPath": "/Applications/Meldom.app",
+      "installCommand": "curl -fsSL https://meldom.com/install.sh | sh",
+      "launchCommand": null
+    },
+    {
+      "os": "Windows",
+      "installPath": null,
+      "installCommand": null,
+      "launchCommand": null
+    }
+  ]
+}
