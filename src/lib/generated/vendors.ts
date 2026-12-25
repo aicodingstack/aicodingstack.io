@@ -47,6 +47,7 @@ import Tabnine from '../../../manifests/vendors/tabnine.json'
 import Tencent from '../../../manifests/vendors/tencent.json'
 import TogetherAi from '../../../manifests/vendors/together-ai.json'
 import VerdentAi from '../../../manifests/vendors/verdent-ai.json'
+import VooqiApi from '../../../manifests/vendors/vooqi-api.json'
 import Vscodium from '../../../manifests/vendors/vscodium.json'
 import Xai from '../../../manifests/vendors/xai.json'
 import Xiaomi from '../../../manifests/vendors/xiaomi.json'
@@ -98,6 +99,7 @@ export const vendorsData = [
   Tencent,
   TogetherAi,
   VerdentAi,
+  VooqiApi,
   Vscodium,
   Xai,
   Xiaomi,
