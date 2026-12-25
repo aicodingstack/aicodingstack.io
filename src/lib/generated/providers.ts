@@ -19,6 +19,7 @@ import Openai from '../../../manifests/providers/openai.json'
 import Openrouter from '../../../manifests/providers/openrouter.json'
 import Siliconflow from '../../../manifests/providers/siliconflow.json'
 import TogetherAi from '../../../manifests/providers/together-ai.json'
+import VooqiApi from '../../../manifests/providers/vooqi-api.json'
 import Xai from '../../../manifests/providers/xai.json'
 import ZAi from '../../../manifests/providers/z-ai.json'
 import type { ManifestProvider } from '../../types/manifests'
@@ -39,6 +40,7 @@ export const providersData = [
   Openrouter,
   Siliconflow,
   TogetherAi,
+  VooqiApi,
   Xai,
   ZAi,
 ] as unknown as ManifestProvider[]
