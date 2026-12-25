@@ -53,18 +53,12 @@
     {
       "url": "https://vooqi.xyz/",
       "title": "伍六七API official homepage",
-      "fields": [
-        "name",
-        "description",
-        "websiteUrl"
-      ]
+      "fields": ["name", "description", "websiteUrl"]
     },
     {
       "url": "https://vooqi.xyz/model-plaza?embedded=1",
       "title": "伍六七API public model and pricing catalog",
-      "fields": [
-        "description"
-      ]
+      "fields": ["description"]
     }
   ],
   "lastVerifiedAt": "2026-12-21",
