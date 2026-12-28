@@ -344,6 +344,11 @@
       "source": null
     },
     {
+      "vendorId": "vooqi-api",
+      "stage": "startup",
+      "source": null
+    },
+    {
       "vendorId": "vscodium",
       "stage": "startup",
       "source": null

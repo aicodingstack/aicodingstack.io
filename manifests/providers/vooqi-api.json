@@ -1,0 +1,81 @@
+{
+  "$schema": "../$schemas/provider.schema.json",
+  "id": "vooqi-api",
+  "name": "伍六七API",
+  "description": "A paid multi-model API relay with a public catalog of supported models and prices.",
+  "translations": {
+    "de": {
+      "description": "Ein kostenpflichtiger API-Relay für mehrere KI-Modelle mit einem öffentlichen Katalog unterstützter Modelle und Preise."
+    },
+    "es": {
+      "description": "Servicio de retransmisión de API de pago para varios modelos de IA, con un catálogo público de modelos compatibles y precios."
+    },
+    "fr": {
+      "description": "Un relais API payant pour plusieurs modèles d’IA, avec un catalogue public des modèles pris en charge et des prix."
+    },
+    "id": {
+      "description": "Layanan perantara API berbayar untuk berbagai model AI, dengan katalog model yang didukung dan harga yang tersedia untuk umum."
+    },
+    "ja": {
+      "description": "複数のAIモデルに有料APIでアクセスでき、対応モデルと料金の一覧を公開するサービス。"
+    },
+    "ko": {
+      "description": "여러 AI 모델에 유료 API로 접근할 수 있으며 지원 모델과 가격을 공개합니다."
+    },
+    "pt": {
+      "description": "Serviço pago de intermediação de API para vários modelos de IA, com catálogo público de modelos compatíveis e preços."
+    },
+    "ru": {
+      "description": "Платный API-посредник для доступа к нескольким моделям ИИ с открытым каталогом поддерживаемых моделей и цен."
+    },
+    "tr": {
+      "description": "Birden fazla yapay zekâ modeline erişim sunan, desteklenen modelleri ve fiyatları herkese açık katalogda yayımlayan ücretli API aracı hizmeti."
+    },
+    "zh-Hans": {
+      "description": "提供多模型付费 API 接入，并公开展示支持的模型和价格。"
+    },
+    "zh-Hant": {
+      "description": "提供多模型付費 API 存取，並公開展示支援的模型和價格。"
+    }
+  },
+  "verified": false,
+  "websiteUrl": "https://vooqi.xyz/",
+  "docsUrl": "https://vooqi.xyz/docs/",
+  "vendor": "伍六七API",
+  "type": "model-service-provider",
+  "applyKeyUrl": null,
+  "platformUrls": {
+    "huggingface": null,
+    "artificialAnalysis": null,
+    "openrouter": null
+  },
+  "communityUrls": {
+    "linkedin": null,
+    "twitter": null,
+    "github": null,
+    "youtube": null,
+    "discord": null,
+    "reddit": null,
+    "blog": null
+  },
+  "sources": [
+    {
+      "url": "https://vooqi.xyz/",
+      "title": "伍六七API official homepage",
+      "fields": ["name", "description", "websiteUrl", "type"]
+    },
+    {
+      "url": "https://vooqi.xyz/model-plaza?embedded=1",
+      "title": "伍六七API public model and pricing catalog",
+      "fields": ["description"]
+    },
+    {
+      "url": "https://vooqi.xyz/docs/",
+      "title": "伍六七API public API documentation",
+      "fields": ["docsUrl"]
+    }
+  ],
+  "lastVerifiedAt": "2026-12-21",
+  "verifiedBy": "codex-agent",
+  "confidence": "medium"
+}
