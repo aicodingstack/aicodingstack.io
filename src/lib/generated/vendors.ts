@@ -27,6 +27,7 @@ import Gitlab from '../../../manifests/vendors/gitlab.json'
 import Google from '../../../manifests/vendors/google.json'
 import Jetbrains from '../../../manifests/vendors/jetbrains.json'
 import Kilo from '../../../manifests/vendors/kilo.json'
+import Meldom from '../../../manifests/vendors/meldom.json'
 import Meta from '../../../manifests/vendors/meta.json'
 import Microsoft from '../../../manifests/vendors/microsoft.json'
 import Minimax from '../../../manifests/vendors/minimax.json'
@@ -78,6 +79,7 @@ export const vendorsData = [
   Google,
   Jetbrains,
   Kilo,
+  Meldom,
   Meta,
   Microsoft,
   Minimax,
